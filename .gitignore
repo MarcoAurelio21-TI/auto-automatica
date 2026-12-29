@@ -1,0 +1,22 @@
+# Chaves e segredos
+.env
+.streamlit/secrets.toml
+
+# Ambientes virtuais
+.venv/
+venv/
+
+# Modelos pesados do Whisper (ficam só na máquina local)
+models/
+
+# Arquivos temporários de áudio
+temp/
+
+# Cache do Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Sistema
+.DS_Store
+Thumbs.db
